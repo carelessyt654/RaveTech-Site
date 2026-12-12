@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>whoopies i made an oopsies</title>
+    <title>RaveTech</title>
     <link rel="shortcut icon" type="image/png" href="img/RAVE_TECH_ICON.png">
     
     <style>
@@ -15,8 +15,19 @@
             font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; 
             color: white;
             padding-bottom: 50px;
+        }
 
-      .fuck { 
+        @keyframes fadeIn { 
+            from { opacity: 0; transform: translateY(10px); } 
+            to { opacity: 1; transform: translateY(0); } 
+        }
+
+        @keyframes fadeInSocials { 
+            from { opacity: 0; transform: translateY(50px); } 
+            to { opacity: 1; transform: translateY(0); } 
+        }
+
+        .rave-text { 
             text-align: center; 
             font-size: 6rem; 
             font-weight: bold; 
@@ -28,10 +39,106 @@
             animation: fadeIn 1.5s ease-out forwards;
         } 
 
-          </style>
+        .about_me, .socials, .projects { 
+            text-align: center; 
+            font-size: 2.5rem; 
+            font-weight: bold; 
+            -webkit-text-stroke: 15px purple; 
+            text-stroke: 15.5px purple; 
+            margin-top: 50px; 
+            paint-order: stroke fill; 
+            animation: fadeIn 1.5s ease-out forwards;
+        } 
+
+        .about_metext { 
+            text-align: center; 
+            font-size: 1.25rem; 
+            max-width: 550px;
+            -webkit-text-stroke: 0.453px purple; 
+            text-stroke: 1px purple; 
+            margin: 20px auto 0 auto;
+            line-height: 1.6;
+            padding: 0 20px;
+            text-shadow: 2px 2px 4px rgba(238, 0, 255, 0.8);
+            animation: fadeIn 1.5s ease-out forwards;
+        } 
+
+        .idkwhattocallthis { 
+            text-align: center; 
+            font-size: 1rem; 
+            font-style: italic;
+            margin-top: 5px; 
+            opacity: 0.9;
+            text-shadow: 1px 1px 3px rgba(242, 0, 255, 0.8);
+            animation: fadeIn 1.5s ease-out forwards;
+        } 
+       
+        .social-container {
+            text-align: center;
+            margin-top: 30px;
+        }
+
+        .youtube { 
+            animation: fadeInSocials 1.5s ease-out forwards; 
+            display: inline-block; 
+            margin: 0 15px;
+            transition: transform 0.2s ease;
+            transition: transform 0.2s ease-in-out;
+        }
+            .youtube:hover {
+             transform: scale(1.1);
+        }
+.projects-container {
+  text-align: center;
+  margin-top: 30px;
+}
+
+        .projects-button {
+  animation: fadeInSocials 1.5s ease-out forwards;
+  display: inline-block;
+  margin: 0 15px;
+  transition: transform 0.2s ease-in-out;
+        }
+
+      .projects-button:hover {
+  transform: scale(1.1);
+}
+   
+
+    </style>
 </head>
 <body>
 
-       <div class="rave-text">if you see this, ravetech broke the site while editing it and gave up for the night... will be back up later</div> 
-  </head>
-<body>
+    <div class="rave-text">RaveTech</div> 
+
+    <div class="about_me">About me:</div> 
+
+    <div class="about_metext">My name is Cayden, I'm a 14 year old content creator from the US (🇺🇸) who has also developed a love for technology and how things work. Thats why I run a YouTube Channel called "RaveTech" where I make videos talking about, messing with, and reviewing tech! I also run a channel called "CareLess" where I post (usually non-tech focused) skits and parodies! Apart from the internet, I enjoy biking, gaming (mainly Roblox tbh), and music!! BTW I coded this site myself! as I'm trying to learn web development.</div> 
+
+    <div class="socials">Where can you find me?</div> 
+
+    <div class="idkwhattocallthis">(im most active on these sites)</div> 
+
+    <div class="social-container">
+        <a href="https://youtube.com/@ravetech1" target="_blank" class="youtube"> 
+            <img src="img/youtube.png" alt="youtube button" style="width:150px; height:auto;"> 
+        </a> 
+        <a href="https://x.com/carelessyt654" target="_blank" class="youtube"> 
+            <img src="img/twitter.png" alt="x" style="width:150px; height:auto;"> 
+        </a> 
+        <a href="https://discord.gg/SbZvp43Xcz" target="_blank" class="youtube"> 
+            <img src="img/discord.png" alt="discord server" style="width:150px; height:auto;"> 
+        </a> 
+    </div>
+
+    <div class="projects">Projects</div>
+
+     <div class="projects-container">
+        <a href="https://github.com/carelessyt654" target="_blank" class="projects-button"> 
+            <img src="img/projects.png" alt="projectsbutton" style="width:250px; height:auto;"> 
+        </a>
+    </div>
+    
+  <script src="sourcecodebuttonfadething.js"></script>
+</body>       
+</html>

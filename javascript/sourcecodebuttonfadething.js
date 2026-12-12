@@ -1,5 +1,5 @@
 document.addEventListener("DOMContentLoaded", () => {
-  const button = document.querySelector('.projects-button');
+  const buttons = document.querySelectorAll('.projects-button');
 
   const observer = new IntersectionObserver((entries, observer) => {
     entries.forEach(entry => {
@@ -12,8 +12,7 @@ document.addEventListener("DOMContentLoaded", () => {
     threshold: 0.1
   });
 
-  if (button) {
+  buttons.forEach(button => {
     observer.observe(button);
-  }
+  });
 });
-
